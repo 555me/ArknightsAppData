@@ -32,10 +32,11 @@
     "picboot_0_1_1",
     "picboot_0_1_2",
     "picboot_0_1_3",
+    "picclassicattain_80_0_2",
     "picclassic_attain_57_0_2",
-    "picdouble_78_0_2",
     "picdouble_79_0_2",
     "picdouble_79_0_5",
+    "picdouble_80_0_2",
     "piclimited_79_0_1",
     "picnorm_58_0_5",
     "picnorm_58_0_7",
@@ -43,16 +44,18 @@
     "picnorm_71_0_5",
     "picnorm_79_0_3",
     "picnorm_79_0_4",
-    "picreturn_71_0_1"
+    "picreturn_71_0_1",
+    "picsingle_80_0_1"
   ],
   "_values": [
     "Arts/UI/HomeBanners/Gacha/picBoot_0_1_1",
     "Arts/UI/HomeBanners/Gacha/picBoot_0_1_2",
     "Arts/UI/HomeBanners/Gacha/picBoot_0_1_3",
+    "Arts/UI/HomeBanners/Gacha/picClassicAttain_80_0_2",
     "Arts/UI/HomeBanners/Gacha/picClassic_Attain_57_0_2",
-    "Arts/UI/HomeBanners/Gacha/picDouble_78_0_2",
     "Arts/UI/HomeBanners/Gacha/picDouble_79_0_2",
     "Arts/UI/HomeBanners/Gacha/picDouble_79_0_5",
+    "Arts/UI/HomeBanners/Gacha/picDouble_80_0_2",
     "Arts/UI/HomeBanners/Gacha/picLimited_79_0_1",
     "Arts/UI/HomeBanners/Gacha/picNORM_58_0_5",
     "Arts/UI/HomeBanners/Gacha/picNORM_58_0_7",
@@ -60,6 +63,7 @@
     "Arts/UI/HomeBanners/Gacha/picNorm_71_0_5",
     "Arts/UI/HomeBanners/Gacha/picNorm_79_0_3",
     "Arts/UI/HomeBanners/Gacha/picNorm_79_0_4",
-    "Arts/UI/HomeBanners/Gacha/picReturn_71_0_1"
+    "Arts/UI/HomeBanners/Gacha/picReturn_71_0_1",
+    "Arts/UI/HomeBanners/Gacha/picSingle_80_0_1"
   ]
 }
